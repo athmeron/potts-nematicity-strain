@@ -1,0 +1,5 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+# third-party figure from a published paper: not redistributed
+figures/unstrained nematicity fernandes.png
