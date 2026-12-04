@@ -36,6 +36,8 @@ The slow simulations save their raw results next to the notebook. On a re-run th
 | `potts_negfield_binder.npz` | Binder crossings for T_c(h), h < 0 |
 | `potts_negfield_corr_data.npz` | correlation length for h < 0 |
 | `potts_phase_diagram_data.npz` | (h, T) scan behind the phase-diagram colour maps |
+| `potts_strongfield_binder.npz` | Binder crossings for T_c(h) at h = −1, −3 |
+| `potts_crossover_data.npz` | χ_h peaks locating the h > 0 crossover |
 
 Exported plots are in [`figures/`](figures/).
 
