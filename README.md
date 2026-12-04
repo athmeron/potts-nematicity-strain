@@ -20,6 +20,8 @@ Everything lives in one notebook, [`potts_swendsen_wang.ipynb`](potts_swendsen_w
 - Correlation length in a field:
   - h > 0: crossover, with longitudinal and transverse channels.
   - h < 0: Ising transition line T_c(h) and the crossover from Potts to Ising exponents.
+- Thermodynamics for h < 0 (red/white order, its susceptibility, energy, specific heat).
+- The combined (h, T) phase diagram: the Ising transition line for h < 0, the first-order line at h = 0 below T_c, the Potts critical point, and the crossover for h > 0.
 
 ## Simulation data
 
@@ -33,6 +35,7 @@ The slow simulations save their raw results next to the notebook. On a re-run th
 | `potts_field_corr_data.npz` | correlation length for h > 0 |
 | `potts_negfield_binder.npz` | Binder crossings for T_c(h), h < 0 |
 | `potts_negfield_corr_data.npz` | correlation length for h < 0 |
+| `potts_phase_diagram_data.npz` | (h, T) scan behind the phase-diagram colour maps |
 
 Exported plots are in [`figures/`](figures/).
 
